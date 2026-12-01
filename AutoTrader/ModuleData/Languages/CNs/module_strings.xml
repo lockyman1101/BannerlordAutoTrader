@@ -56,7 +56,7 @@
     <string id="ATTradeArmor" text="交易护甲（卖出 X 阶及以下）" />
     <string id="ATTradeGoods" text="交易货物" />
     <string id="ATTradeConsumables" text="交易食物" />
-    <string id="ATTradeLivestock" text="交易牲畜（可能导致放牧减速）" />
+    <string id="ATTradeLivestock" text="交易牲畜（畜群过多可能降低移速）" />
     <!---->
     <string id="ATAll" text="全部" />
     <string id="ATInf" text="无限" />
